@@ -53,3 +53,6 @@
 [submodule "EmpireCompiler/Data/ReferenceSourceLibraries/SharpHound"]
 	path = EmpireCompiler/Data/ReferenceSourceLibraries/SharpHound
 	url = https://github.com/SpecterOps/SharpHound.git
+[submodule "EmpireCompiler/Data/ReferenceSourceLibraries/SweetPotato"]
+	path = EmpireCompiler/Data/ReferenceSourceLibraries/SweetPotato
+	url = https://github.com/CCob/SweetPotato.git
